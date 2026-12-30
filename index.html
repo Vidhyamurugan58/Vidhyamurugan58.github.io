@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vidhya A P — Chemical Engineering student portfolio.">
+<title>Vidhya A P | Student Portfolio</title>
+<style>
+:root {
+  --navy: #142b4a;
+  --blue: #2563a6;
+  --ink: #202b38;
+  --muted: #637184;
+  --paper: #fff;
+  --line: #dce4ee;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: #f3f6fa;
+  line-height: 1.65;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--navy);
+  color: #fff;
+}
+
+.nav {
+  max-width: 1080px;
+  margin: auto;
+  padding: 13px 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.nav a {
+  color: #e5edf7;
+  text-decoration: none;
+  font-size: .88rem;
+  margin-right: 14px;
+}
+
+.nav a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.container {
+  width: min(100% - 40px, 1000px);
+  margin: auto;
+}
+
+.hero {
+  background: linear-gradient(130deg, #142b4a, #245b91);
+  color: #fff;
+  padding: 60px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 30px;
+  align-items: center;
+}
+
+.eyebrow {
+  letter-spacing: .12em;
+  font-size: .82rem;
+  font-weight: 700;
+  opacity: .9;
+}
+
+h1 {
+  margin: 8px 0;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  line-height: 1.1;
+}
+
+.hero p {
+  max-width: 650px;
+  color: #e5edf7;
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid #ffffff70;
+  border-radius: 30px;
+  padding: 6px 12px;
+  margin: 4px 5px 0 0;
+  font-size: .82rem;
+}
+
+.monogram {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 2px solid #ffffff8c;
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+main { padding: 28px 0 55px; }
+
+section {
+  scroll-margin-top: 100px;
+  margin: 28px 0;
+}
+
+.section-title {
+  color: var(--navy);
+  font-size: 1.35rem;
+  border-left: 4px solid var(--blue);
+  padding-left: 10px;
+}
+
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.item h3 {
+  margin: 0 0 5px;
+  color: var(--navy);
+  font-size: 1.05rem;
+}
+
+.item p, .meta { color: var(--muted); }
+
+.meta { font-size: .85rem; }
+
+ul { padding-left: 21px; margin: 8px 0; }
+
+li { margin: 5px 0; }
+
+.education-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.education-table th,
+.education-table td {
+  border: 1px solid var(--line);
+  padding: 12px;
+  text-align: left;
+}
+
+.education-table th {
+  background: #edf2f7;
+  color: var(--navy);
+}
+
+.pill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.pill {
+  background: #edf3fa;
+  color: var(--navy);
+  border: 1px solid #d7e2ef;
+  border-radius: 24px;
+  padding: 7px 12px;
+  font-size: .9rem;
+}
+
+.quote {
+  color: #60758d;
+  font-style: italic;
+  margin: 18px 0 0;
+}
+
+a { color: var(--blue); }
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 22px;
+}
+
+@media(max-width:700px) {
+  .grid, .hero-grid { grid-template-columns: 1fr; }
+
+  .monogram {
+    width: 105px;
+    height: 105px;
+    font-size: 2.2rem;
+    grid-row: 1;
+  }
+
+  .nav { align-items: flex-start; }
+
+  .nav div { line-height: 2; }
+}
+
+@media print {
+  .topbar { position: static; }
+  .hero { padding: 35px 0; }
+  body { background: #fff; }
+  .card { break-inside: avoid; }
+  a { color: inherit; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<nav class="nav">
+<b>VIDHYA A P</b>
+<div>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#achievements">Achievements</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<div class="hero">
+<div class="container hero-grid">
+<div>
+<div class="eyebrow">STUDENT PORTFOLIO</div>
+<h1>Vidhya A P</h1>
+<div>B.Tech Chemical Engineering Student · KPRIET</div>
+<p>Curious learner with an interest in technology, creative thinking and sustainable solutions to real-world problems.</p>
+<span class="tag">Chemical Engineering</span>
+<span class="tag">Technology</span>
+<span class="tag">Creative Thinking</span>
+</div>
+<div class="monogram" aria-label="Vidhya initials">VA</div>
+</div>
+</div>
+
+<main class="container">
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<div class="card">
+<p>A passionate and dedicated B.Tech Chemical Engineering student with a strong interest in learning new technologies, solving real-world problems and contributing to the growth of an organization.</p>
+<h3>Career Objective</h3>
+<p>To build a career in Chemical Engineering at a reputed organization, where I can apply my knowledge, contribute to innovative solutions and grow continuously in a challenging and dynamic environment.</p>
+</div>
+</section>
+
+<section id="education">
+<h2 class="section-title">Education</h2>
+<div class="card">
+<table class="education-table">
+<thead>
+<tr>
+<th>Qualification</th>
+<th>Institution</th>
+<th>Marks / Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B.Tech – Chemical Engineering</td>
+<td>KPR Institute of Engineering and Technology, Coimbatore</td>
+<td>Pursuing</td>
+</tr>
+<tr>
+<td>12th</td>
+<td>Gonzaga Matric Higher Secondary School</td>
+<td>537/600 (89.5%)</td>
+</tr>
+<tr>
+<td>10th</td>
+<td>Gonzaga Matric Higher Secondary School</td>
+<td>477/500 (95.4%)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Skills</h2>
+<div class="grid">
+
+<article class="card item">
+<h3>Technical Skills</h3>
+<div class="pill-list">
+<span class="pill">Python (Basics)</span>
+<span class="pill">C Programming</span>
+<span class="pill">Canva</span>
+<span class="pill">Graphic Design</span>
+<span class="pill">Presentation</span>
+<span class="pill">Digital Communication</span>
+</div>
+</article>
+
+<article class="card item">
+<h3>Soft Skills</h3>
+<div class="pill-list">
+<span class="pill">Communication</span>
+<span class="pill">Public Speaking</span>
+<span class="pill">Creativity</span>
+<span class="pill">Visual Thinking</span>
+<span class="pill">Debating</span>
+<span class="pill">Teamwork</span>
+<span class="pill">Problem Solving</span>
+</div>
+</article>
+
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Project</h2>
+<div class="grid">
+<article class="card item">
+<h3>Waste to Wealth – Petal Essence</h3>
+<p>A sustainable and eco-friendly mini project focused on converting flower waste into valuable products.</p>
+<div class="meta">Mini Project</div>
+<p><b>Tools used:</b> Canva, Basic Python (Research &amp; Analysis)</p>
+</article>
+</div>
+</section>
+
+<section id="achievements">
+<h2 class="section-title">Achievements &amp; Participation</h2>
+<div class="grid">
+
+<article class="card item">
+<h3>Free Assertive Communication Course</h3>
+<p>Completed the course with certificate.</p>
+<div class="meta">Simplilearn</div>
+</article>
+
+<article class="card item">
+<h3>Data Fundamentals</h3>
+<p>IBM SkillsBuild completion certificate.</p>
+<div class="meta">21 Dec 2026</div>
+</article>
+
+<article class="card item">
+<h3>MATLAB Onramp</h3>
+<p>Completed MATLAB Onramp.</p>
+<div class="meta">MathWorks</div>
+</article>
+
+<article class="card item">
+<h3>Introduction to Generative AI Studio</h3>
+<p>Course completion.</p>
+<div class="meta">Google Cloud · Simplilearn</div>
+</article>
+
+<article class="card item">
+<h3>Gemini Certified Student (K12)</h3>
+<p>Certification from Google for Education.</p>
+</article>
+
+<article class="card item">
+<h3>Rural Outreach &amp; Community Empowerment</h3>
+<p>Participated in the NSS activity.</p>
+<div class="meta">NSS Cell, KPRIET</div>
+</article>
+
+<article class="card item">
+<h3>FUSION 2026</h3>
+<p>Participated in the 24-hour Hardware Hackathon on Smart Campus and Buildings.</p>
+</article>
+
+<article class="card item">
+<h3>AI | E Workshop</h3>
+<p>Attended the workshop.</p>
+<div class="meta">EC-Council · 28 Nov 2026</div>
+</article>
+
+<article class="card item">
+<h3>Hands-Only CPR</h3>
+<p>Participation certificate.</p>
+<div class="meta">American Heart Association · 18 Nov 2026</div>
+</article>
+
+<article class="card item">
+<h3>Data Analytics Webinar</h3>
+<p>Participated in the webinar.</p>
+<div class="meta">Brand Monk Academy / NSDC · 21 Nov 2026</div>
+</article>
+
+<article class="card item">
+<h3>CINERECAP 4.0</h3>
+<p>Participated in the event organized by NAADAKALAYA, Drama Club of KPRIET.</p>
+</article>
+
+<article class="card item">
+<h3>EARTH NEXUS</h3>
+<p>Participated in the event.</p>
+<div class="meta">Department of Chemistry, PSG College of Arts &amp; Science</div>
+</article>
+
+<article class="card item">
+<h3>Other Events</h3>
+<p>Certificate of participation in various events.</p>
+</article>
+
+</div>
+</section>
+
+<section id="strengths">
+<h2 class="section-title">Strengths &amp; Languages</h2>
+<div class="grid">
+<div class="card">
+<h3>Key Strengths</h3>
+<ul>
+<li>Quick Learner</li>
+<li>Analytical Thinking</li>
+<li>Positive Attitude</li>
+<li>Adaptability</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Languages</h3>
+<ul>
+<li>English – Professional</li>
+<li>Tamil – Native</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="interests">
+<h2 class="section-title">Other Interests</h2>
+<div class="card">
+<div class="pill-list">
+<span class="pill">Drawing &amp; Art</span>
+<span class="pill">Music</span>
+<span class="pill">Travel</span>
+<span class="pill">Reading</span>
+<span class="pill">Fitness</span>
+<span class="pill">Ball Badminton</span>
+<span class="pill">Handball</span>
+</div>
+<p class="quote">“Dream Big, Learn Continuously, Achieve More”</p>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<div class="card">
+<p><b>Email:</b>
+<a href="mailto:vidhyamurugan431011@gmail.com">vidhyamurugan431011@gmail.com</a>
+</p>
+<p><b>Phone:</b>
+<a href="tel:+919940704950">+91 9940704950</a>
+</p>
+<p><b>Location:</b> Coimbatore, Tamil Nadu</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+© 2026 Vidhya A P · Student Portfolio
+</footer>
+
+</body>
+</html>
